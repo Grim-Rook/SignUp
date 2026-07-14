@@ -1,0 +1,36 @@
+body{
+    background-color: lightgray;
+}
+h1{
+    color: green;
+}
+.header{
+    text-align: center;
+    background-color: green;
+    color: white;
+}
+.heat{
+    color: white;
+}
+.water{
+    background-color: black;
+    color: white;
+}
+.head{
+    background-color: white;
+    text-align: left;
+    margin-left: 70px;
+    margin-right: 70px;
+}
+.he{
+    background-color: white;
+    text-align: left;
+    margin-left: 70px;
+    margin-right: 70px;
+}
+.she{
+    background-color: white;
+    text-align: left;
+    margin-left: 70px;
+    margin-right: 70px;
+}
